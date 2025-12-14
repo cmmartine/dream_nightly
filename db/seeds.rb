@@ -66,7 +66,7 @@ if Rails.env.development?
   ]
 
   create_for_days.each do |num|
-    rand(1..10).times do
+    rand(1..5).times do
       rand_dream = rand(0..19)
       rand_hour = rand(0..9)
       new_dream = Dream.new(

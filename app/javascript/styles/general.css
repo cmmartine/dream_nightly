@@ -96,7 +96,7 @@ a {
   align-content: center;
   bottom: 2px;
   left: 5px;
-  height: 25px;
+  height: fit-content;
   padding: 5px 10px;
   background: rgba(19,2,27,1);
   border: 1px solid #808080;

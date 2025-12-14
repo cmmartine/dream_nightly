@@ -51,3 +51,6 @@ routes:
 
 clean:
 	docker compose exec rails rm -r tmp/letter_opener
+
+cache:
+	docker compose exec rails rails dev:cache

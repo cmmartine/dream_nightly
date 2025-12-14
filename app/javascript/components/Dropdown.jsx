@@ -32,18 +32,18 @@ export default function Dropdown() {
       <div className={openDropdown ? 'dropdown-btn-container dropdown-btn-container-open' : 'dropdown-btn-container'}>
         <button
           className={openDropdown ? 'dropdown-btn close-dropdown-btn open' : 'dropdown-btn'}
-          aria-haspopup="true"
+          aria-haspopup='true'
           aria-expanded={openDropdown}
-          aria-controls="user-menu-items"
+          aria-controls='user-menu-items'
           onClick={(e) => {
             e.preventDefault();
             setOpenDropdown((prev) => !prev);
             changeLineClasses();
           }}
         >
-          <span className={`hamburger-icon-line top-line`}/>
-          <span className={`hamburger-icon-line middle-line`}/>
-          <span className={`hamburger-icon-line bottom-line`}/>
+          <span className={'hamburger-icon-line top-line'}/>
+          <span className={'hamburger-icon-line middle-line'}/>
+          <span className={'hamburger-icon-line bottom-line'}/>
         </button>
       </div>
       { openDropdown && 

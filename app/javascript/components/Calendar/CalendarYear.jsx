@@ -12,7 +12,7 @@ export default function CalendarYear(props) {
     const today = new Date();
 
     // If selected month is in the future (going from 2024 to 2025 on Nov but it's Oct), reset calendar to January
-    if(calendarYear + 1 == today.getFullYear() && calendarMonth > today.getMonth()) {
+    if(calendarYear + 1 == today.getFullYear() && calendarMonth > today.getMonth() + 1) {
       return 0;
     } else {
       return undefined;
