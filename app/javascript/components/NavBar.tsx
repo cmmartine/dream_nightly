@@ -2,8 +2,11 @@ import React from "react";
 import Dropdown from "./Dropdown";
 import { appName } from "../constants/appInfo";
 
-export default function NavBar(props) {
-  const { userStatus } = props;
+type NavBarProps = {
+  userStatus: boolean
+}
+
+export default function NavBar({ userStatus }: NavBarProps) {
 
   return(
     <nav>
