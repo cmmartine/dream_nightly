@@ -7,17 +7,17 @@ export default function LandingPage() {
       <div className='info-page-row'>
         <h2 className='info-text info-call-to-action'>{appDescription.callToAction}</h2>
         <p className='info-text'>{appDescription.body}</p>
-        <div className='screenshot app-screenshot' alt='Image of main dream journal page'/>
+        <div role='img' className='screenshot app-screenshot' aria-label='Image of main dream journal page'/>
       </div>
       <div className='info-page-row'>
         <h3 className='info-text'>{appDescription.calendar.title}</h3>
-        <div className='screenshot calendar-screenshot' alt='Image of dream navigation calendar'/>
+        <div role='img' className='screenshot calendar-screenshot' aria-label='Image of dream navigation calendar'/>
         <p className='info-text'>{appDescription.calendar.text}</p>
       </div>
 
       <div className='info-page-row'>
         <h3 className='info-text'>{appDescription.search.title}</h3>
-        <div className='screenshot search-screenshot' alt='Image of search page'/>
+        <div role='img' className='screenshot search-screenshot' aria-label='Image of search page'/>
         <p className='info-text'>{appDescription.search.text}</p>
       </div>
       <div className='info-page-row'>

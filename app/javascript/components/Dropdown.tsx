@@ -3,19 +3,21 @@ import { useState, useEffect, useRef } from 'react';
 import { logout } from '../api/usersApi';
 import { addOutsideClickListener } from '../util/elementUtils';
 
+type AnimationClass = '' | 'line-open' | 'line-close'
+
 export default function Dropdown() {
-  const [openDropdown, setOpenDropdown] = useState(false);
-  const [animationClass, setAnimationClass] = useState('');
-  const openDropdownRef = useRef(null);
+  const [openDropdown, setOpenDropdown] = useState<boolean>(false);
+  const [animationClass, setAnimationClass] = useState<AnimationClass>('');
+  const openDropdownRef = useRef<HTMLElement | null>(null);
 
    useEffect(() => {
-    let cleanupFunction;
+    let cleanupFunction: (() => void) | null = null;
     if(openDropdown && openDropdownRef?.current) {
       cleanupFunction = addOutsideClickListener(openDropdownRef.current, () => setOpenDropdown(false));
     };
 
     return () => {
-      if (cleanupFunction) cleanupFunction();
+      cleanupFunction?.();
     };
   }, [openDropdown]);
 
